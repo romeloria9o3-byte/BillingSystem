@@ -47,7 +47,7 @@ namespace BillingSystem
             lblTitle.Size = new Size(203, 32);
             lblTitle.TabIndex = 0;
             lblTitle.Text = "BILLING SYSTEM";
-            lblTitle.Click += this.lblTitle_Click;
+            lblTitle.Click += lblTitle_Click;
             // 
             // lblUsername
             // 
@@ -73,7 +73,7 @@ namespace BillingSystem
             lblPassword.Size = new Size(73, 20);
             lblPassword.TabIndex = 3;
             lblPassword.Text = "Password:";
-            lblPassword.Click += this.lblPassword_Click;
+            lblPassword.Click += lblPassword_Click;
             // 
             // txtPassword
             // 
@@ -100,7 +100,7 @@ namespace BillingSystem
             btnCancel.TabIndex = 6;
             btnCancel.Text = "Cancel";
             btnCancel.UseVisualStyleBackColor = true;
-            btnCancel.Click += this.btnCancel_Click;
+            btnCancel.Click += btnCancel_Click;
             // 
             // LoginForm
             // 
@@ -118,7 +118,7 @@ namespace BillingSystem
             MaximizeBox = false;
             Name = "LoginForm";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Billing System - Login";
+            Text = "Billing System v1.0 - Login";
             ResumeLayout(false);
             PerformLayout();
         }
