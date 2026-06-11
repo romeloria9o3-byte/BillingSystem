@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37314.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BillingSystem", "BillingSystem.csproj", "{8189DAE8-749F-48FE-A4AC-B0733D7960D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8189DAE8-749F-48FE-A4AC-B0733D7960D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8189DAE8-749F-48FE-A4AC-B0733D7960D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8189DAE8-749F-48FE-A4AC-B0733D7960D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8189DAE8-749F-48FE-A4AC-B0733D7960D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3116A307-D73D-4887-8B9A-C0043A0EC4C0}
+	EndGlobalSection
+EndGlobal
